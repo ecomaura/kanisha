@@ -252,9 +252,8 @@ const CAT=[
  intro:"Kanisha air motors are known for rugged construction and reliability. Choose piston, vane or gear air motors for stirrers, agitators, motor drives and turn tables."},
 {id:"stirrers",name:"Stirrer / Agitator",icon:"cog",img:"products/pneumatic-piston-stirrer-trolley.webp",sum:"Pneumatic and electric stirrers, homogenisers, blades and impellers.",
  intro:"Pneumatic and electric stirrers for labs, drums, IBCs and process tanks, plus a full range of stirrer blades and impellers."},
-{id:"pumps",name:"Pumps",icon:"lay",img:"products/aodd-pump-pp.webp",sum:"AODD and barrel pumps in pneumatic and electric versions.",soon:true,
- intro:"Pneumatic and electric pumps for transferring liquids.",
- items:[["Barrel Pump","Barrel and drum transfer pump","Pneumatic / Electric"]]},
+{id:"pumps",name:"Pumps",icon:"lay",img:"products/aodd-pump-pp.webp",sum:"AODD and barrel pumps in pneumatic and electric versions.",
+ intro:"Pneumatic and electric pumps for transferring liquids."},
 {id:"accessories",name:"Accessories",icon:"wr",sum:"FRL, ball valves, filter silencers, PU pipe and fittings, blades and impellers.",soon:true,
  intro:"Accessories and spares for our stirrers, air motors and pumps."}
 ];
@@ -303,6 +302,18 @@ const PR=[
  tables:[{t:"AODD pumps: technical specification",head:["Specification","AODD-150","AODD-300","AODD-400","AODD-500"],rows:[["Max flow rate","40 LPM","135 LPM","270 LPM","586 LPM"],["Inlet / discharge (BSP)","½″","1″","1½″","2″"],["Air inlet (BSP)","¼″","⅜″","⅜″","½″"],["Air exhaust (BSP)","½″","½″","½″","¾″"],["Suction lift, dry","1.45 m","3.05 m","4.57 m","4.57 m"],["Suction lift, wet","2.83 m","4.89 m","7.62 m","7.60 m"],["Teflon lift, dry","0.50 m","2.14 m","3.05 m","3.05 m"],["Teflon lift, wet","0.90 m","3.98 m","6.09 m","6.09 m"],["Max particle size","2 mm","3.17 mm","4.76 mm","6.35 mm"]]}],
  apps:["Solvents","Acids","Caustics","High-viscosity liquids","Abrasive media","Hazardous & flammable liquids"],
  gallery:[["products/aodd-pump-pp.webp","AODD pump, white plastic body"],["products/aodd-pump-metal.webp","AODD pump, metal body"]],fit:true},
+{id:"electric-barrel-pump",cat:"pumps",drive:["electric"],name:"Electric Barrel Pump",img:"products/electric-barrel-pump.webp",
+ sum:"Electric motor driven barrel pump for viscous material transfer.",
+ desc:["An electric barrel pump for transferring viscous materials from barrels and drums in industrial use.","Available in 0.5, 1 and 2 HP, in SS 304 or SS 316."],
+ feat:[["Powerful electric motor"],["Smooth and reliable operation"],["Suitable for viscous fluids"],["Sturdy and durable design"],["Low maintenance"],["Long service life"]],
+ specs:[["Drive","Electric motor"],["Power","0.5 HP / 1 HP / 2 HP"],["Voltage","220V / 415V AC"],["Material","SS 304 / SS 316"],["Suitable for","Viscous materials"],["Application","Industrial use"]],
+ apps:["Paint","Chemicals","Pharma","Adhesives","Ink"]},
+{id:"pneumatic-barrel-pump",cat:"pumps",drive:["pneumatic"],name:"Pneumatic Barrel Pump",img:"products/pneumatic-barrel-pump.webp",
+ sum:"Air motor driven barrel pump for viscous material transfer.",
+ desc:["A pneumatic barrel pump for transferring viscous materials from barrels and drums in industrial use.","Available in SS 304 or SS 316."],
+ feat:[["Pneumatic operation"],["Suitable for viscous fluids"],["Sturdy and reliable design"],["Easy installation"],["Low maintenance"],["Long service life"]],
+ specs:[["Drive","Pneumatic motor"],["Material","SS 304 / SS 316"],["Suitable for","Viscous materials"],["Application","Industrial use"]],
+ apps:["Paint","Chemicals","Pharma","Adhesives","Ink"]},
 /* ---------- STIRRERS: PNEUMATIC ---------- */
 {id:"pneumatic-piston-stirrer",cat:"stirrers",drive:["pneumatic"],name:"Pneumatic Piston Motor Stirrer",img:"products/pneumatic-piston-stirrer-trolley.webp",
  sum:"Trolley-mounted, height-adjustable stirrer for paint, pharma, chemical and resin mixing.",
@@ -415,12 +426,10 @@ function renderCat(c,sub){
    h+=`<p class="lead">Available in these forms, in pneumatic and electric drive: </p><div class="forms">${FORMS.map(x=>`<span>${x}</span>`).join("")}</div><div class="pl">${L2.map(pcard).join("")}</div>`;
    if(f=="all") h+=`<h3 class="sec">Stirrer blades & impellers</h3><div class="pl">${IMP.map(icard).join("")}</div>`;
   }
- }else if(c.items){
-  const its=c.items.filter(i=>!sub||i[2].toLowerCase().includes(sub));
-  if(c.id=="pumps") h+=`<div class="flt">${[["","All"],["electric","Electric Pump"],["pneumatic","Pneumatic Pump"]].map(x=>`<a class="${(sub||"")==x[0]?"on":""}" href="#pumps${x[0]?"/"+x[0]:""}">${x[1]}</a>`).join("")}</div>`;
+ }else if(c.id=="pumps"){
+  h+=`<div class="flt">${[["","All"],["electric","Electric Pump"],["pneumatic","Pneumatic Pump"]].map(x=>`<a class="${(sub||"")==x[0]?"on":""}" href="#pumps${x[0]?"/"+x[0]:""}">${x[1]}</a>`).join("")}</div>`;
   const ps=PR.filter(p=>p.cat==c.id&&(!sub||p.drive.includes(sub)));
   if(ps.length) h+=`<div class="pl" style="margin-bottom:30px">${ps.map(pcard).join("")}</div>`;
-  h+=`<div class="soon">${its.map(i=>`<div class="card"><div class="ph pp w0"><svg class="i"><use href="#${c.icon}"/></svg></div><div class="b"><span class="dv">${i[2]}</span><h3>${i[0]}</h3><p>${i[1]}</p><a class="more" href="#contact" data-enq="${i[0]}">Enquire ${AR}</a></div></div>`).join("")}</div><div class="tip"><b>Barrel pump specifications coming soon.</b> For models, capacities and prices, contact our team.</div>`;
  }else if(c.id=="accessories"){
   h+=`<div class="soon" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">${ACC.map(a=>`<div class="card">${a[4]?`<div class="ph pp"><img src="${I(a[4])}" alt="${a[0]}" loading="lazy"></div>`:""}<div class="b" style="padding-top:26px"><span class="dv">${a[1]}</span><h3>${a[0]}</h3>${a[2].map(t=>`<p>${t}</p>`).join("")}${a[3]?kv(a[3]):""}<a class="more" href="#contact" data-enq="${a[0]}">Enquire ${AR}</a></div></div>`).join("")}</div><h3 class="sec">Stirrer blades & impellers</h3><div class="pl">${IMP.map(icard).join("")}</div><div class="tip" style="margin-top:30px"><b>Need another accessory or spare?</b> Tell us what you need and we will help you choose.</div><a class="btn" href="#contact" data-enq="${c.name}">Enquire now ${AR}</a>`;
  }else if(c.soon){
