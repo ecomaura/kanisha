@@ -43,9 +43,9 @@ section{padding:84px 0}.sh{text-align:center;max-width:640px;margin:0 auto 46px}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}.st{text-align:center;padding:0 10px;position:relative}.st:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:72px;height:72px;margin:0 auto 18px;border-radius:50%;font:800 28px Sora;color:#fff;background:linear-gradient(135deg,var(--g),#0aa5a5);box-shadow:0 0 0 8px #e7f6ec}.st:nth-child(2):before{background:linear-gradient(135deg,var(--o),#ff5e3a);box-shadow:0 0 0 8px #fff0d9}.st:nth-child(3):before{background:linear-gradient(135deg,#1f6feb,#0f1e3d);box-shadow:0 0 0 8px #e5eeff}.st:nth-child(4):before{background:linear-gradient(135deg,#d6336c,#f28c00);box-shadow:0 0 0 8px #ffe3ec}.st p{color:var(--mut);font-size:14.5px;margin-top:6px}
 .gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:150px;gap:14px}.gal .ph{border-radius:18px}.gal .tl{grid-column:span 2;grid-row:span 2}.gal .wd{grid-column:span 2}
 .tm{background:#e7f6ec}.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.tq{background:#fff;border-radius:22px;padding:28px;position:relative}.tq .q{font:800 70px/0.6 Sora;color:var(--o);opacity:.5}.tq p{margin:10px 0 18px}.tq .au{display:flex;gap:12px;align-items:center}.av{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#1f6feb,#2e9e4f);display:grid;place-items:center;color:#fff}.stars{color:var(--o);display:flex;gap:2px;margin-bottom:6px}.stars svg{width:16px;height:16px;fill:currentColor}
-.br{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:10px}.br div{height:74px;border:2px dashed #c8d3e6;border-radius:16px;display:grid;place-items:center;color:#8794ad;font-size:13px;font-weight:600;background:#fff}
+.br{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:10px}.br div{width:calc(25% - 12px)}.br img{max-width:100%;max-height:100%;object-fit:contain}.br div.dk{background:#0f1e3d!important}.br div{height:110px;box-sizing:border-box;padding:14px;border:2px dashed #c8d3e6;border-radius:16px;display:flex;align-items:center;justify-content:center;color:#8794ad;font-size:13px;font-weight:600;background:#fff}
 .faq{background:var(--soft)}.fq{max-width:820px;margin:auto;display:grid;gap:12px}.fq details{background:#fff;border-radius:16px;padding:18px 22px;border-left:5px solid var(--g)}.fq details:nth-child(even){border-color:var(--o)}.fq summary{font-weight:600;cursor:pointer}.fq p{color:var(--mut);margin-top:10px}
-@media(max-width:900px){.fg,.tg{grid-template-columns:1fr}.steps,.br{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}.gal .tl{grid-column:span 2}}
+@media(max-width:900px){.fg,.tg{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.br div{width:calc(50% - 8px)}.gal{grid-template-columns:1fr 1fr}.gal .tl{grid-column:span 2}}
 .pgh{padding:70px 0;background:linear-gradient(120deg,var(--n),#1b3a78);color:#fff;position:relative;overflow:hidden}.pgh:after{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(var(--o),transparent 70%);opacity:.5}.pgh h1{font-size:clamp(32px,5vw,50px);position:relative;z-index:1}.pgh p{color:#cfd8ea;position:relative;z-index:1}
 .pl{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.pl .ph{height:200px}
 .vals{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
@@ -82,7 +82,7 @@ header{border-bottom:3px solid var(--o)}nav a{text-transform:uppercase;letter-sp
 .fc{border:2px solid var(--n);box-shadow:none;background:#fff}.chips span,.chips span:nth-child(2){background:var(--n);color:#fff}
 .st:before,.st:nth-child(n):before{background:var(--n)!important;color:var(--o);box-shadow:0 0 0 6px #e4e8ee;clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px)}
 .tm{background:var(--n)}.tm .sh h2{color:#fff}.tm .sh p{color:#b9c6df}.tm .sh small{background:var(--o);color:var(--n)}.tq{border-bottom:6px solid var(--o)}.av{background:var(--n)}
-.br div{border:2px dashed var(--n);color:var(--n)}
+.br div{border:2px solid var(--n);color:var(--n)}
 .fq details,.fq details:nth-child(even){border-left:6px solid var(--o);border-color:var(--o)}
 .cta2{background:var(--n);border-left:14px solid var(--o)}
 .pgh{background:var(--n)}.pgh:after{background:var(--hz);opacity:1;width:260px;height:auto;inset:0 0 0 auto;border-radius:0;clip-path:polygon(50px 0,100% 0,100% 100%,0 100%)}
@@ -204,7 +204,7 @@ nav a{white-space:nowrap}
 <div class="tq"><div class="q">&ldquo;</div><div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.500l1.600-7.200L2 9.600 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.500l1.600-7.200L2 9.600 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.500l1.600-7.200L2 9.600 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.500l1.600-7.200L2 9.600 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.500l1.600-7.200L2 9.600 9 9z"/></svg></div><p>Client testimonial goes here. Share how the product performed for your plant.</p><div class="au"><div class="av"><svg class="i"><use href="#us"/></svg></div><div><b>Client Name</b><br><small>Company, City</small></div></div></div>
 <div class="tq"><div class="q">&ldquo;</div><p>Client testimonial goes here. Mention quality, support and delivery.</p><div class="au"><div class="av"><svg class="i"><use href="#us"/></svg></div><div><b>Client Name</b><br><small>Company, City</small></div></div></div>
 <div class="tq"><div class="q">&ldquo;</div><p>Client testimonial goes here. Mention training and after-sales help.</p><div class="au"><div class="av"><svg class="i"><use href="#us"/></svg></div><div><b>Client Name</b><br><small>Company, City</small></div></div></div></div></div></section>
-<section><div class="w"><div class="sh"><small>Our Clients &amp; Brands</small><h2>Tied up with leading brands</h2></div><div class="br"><div>Logo</div><div>Logo</div><div>Logo</div><div>Logo</div><div>Logo</div><div>Logo</div></div></div></section>
+<section><div class="w"><div class="sh"><small>Our Clients &amp; Brands</small><h2>Tied up with leading brands</h2></div><div class="br"><div class=dk><img src="images/clients/asian-paints-ppg-automotive.webp" alt="Asian Paints PPG (automotive, marine and speciality coatings)" loading="lazy"></div><div><img src="images/clients/asian-paints-ppg-protective.webp" alt="Asian Paints PPG (protective, performance and powder coatings)" loading="lazy"></div><div><img src="images/clients/amcor.webp" alt="Amcor" loading="lazy"></div><div><img src="images/clients/gmm.webp" alt="GMM non-stick coatings" loading="lazy"></div><div><img src="images/clients/uflex.webp" alt="Uflex" loading="lazy"></div><div><img src="images/clients/national-paints.webp" alt="National Paints" loading="lazy"></div><div><img src="images/clients/berger-paints.webp" alt="Berger Paints" loading="lazy"></div></div></div></section>
 <section class="faq"><div class="w"><div class="sh"><small>FAQ</small><h2>Frequently asked questions</h2></div><div class="fq">
 <details><summary>Which industries do you serve?</summary><p>Automobile, construction and chemical plants, among others.</p></details>
 <details><summary>Do you offer training and support?</summary><p>Yes. We provide a user manual and operational training with our products.</p></details>
@@ -248,7 +248,7 @@ nav a{white-space:nowrap}
 const $=id=>document.getElementById(id),I=p=>"images/"+p;
 const SOON="Detailed specifications for this model are available on request. Share your tank size, material and duty requirement and our team will recommend the right configuration.";
 const CAT=[
-{id:"air-motors",name:"Air Motors",icon:"wind",img:"details/vane-motor.webp",sum:"Piston, vane and gear air motors for compact, spark-free, high-torque drive.",
+{id:"air-motors",name:"Air Motors",icon:"wind",img:"products/vane-air-motor.webp",sum:"Piston, vane and gear air motors for compact, spark-free, high-torque drive.",
  intro:"Kanisha air motors are known for rugged construction and reliability. Choose piston, vane or gear air motors for stirrers, agitators, motor drives and turn tables."},
 {id:"stirrers",name:"Stirrer / Agitator",icon:"cog",img:"products/pneumatic-piston-stirrer-trolley.webp",sum:"Pneumatic and electric stirrers, homogenisers, blades and impellers.",
  intro:"Pneumatic and electric stirrers for labs, drums, IBCs and process tanks, plus a full range of stirrer blades and impellers."},
@@ -269,7 +269,7 @@ const KAT=["Paint & Coatings","Chemical","Pharmaceutical","Food & Beverage","Cos
 const MOTORS=[["Motor power (HP)","0.125, 0.25, 0.33, 0.5, 0.9"],["RPM","150 – 3000 rpm"],["Motor type","Electric, Piston, Vane"],["Construction","Mostly stainless steel, used in pharmaceutical applications"]];
 const PR=[
 /* ---------- AIR MOTORS ---------- */
-{id:"piston-air-motor",cat:"air-motors",name:"Piston Air Motor",img:"products/piston-air-motor-stirrers.webp",
+{id:"piston-air-motor",cat:"air-motors",name:"Piston Air Motor",img:"products/piston-air-motor.webp",
  sum:"Radial piston design: high torque with low air consumption.",
  desc:["Kanisha Industrial Product’s patented, high-precision radial piston design delivers high torque without the high air consumption and air loss of typical vane-type air motors.",
  "Piston motors are well balanced. With three, five or six pistons they give even torque at all speeds and smooth power delivery on every revolution, in either direction of rotation. Because of the weight of the reciprocating parts, this type of motor runs much slower than a vane motor. Free speed is usually 3000 RPM or less, and maximum horsepower is usually developed at 1000 RPM or less."],
@@ -279,7 +279,7 @@ const PR=[
  tables:[{t:"Piston air motors: technical specification",head:["Model","HP","RPM"],rows:[["M1","0.11","1100"],["M2","0.16","1000"],["M3","0.25","900"],["M4","0.33","850"],["M5","0.5","750"],["M6","0.75","700"],["M7","1.2","985"],["M9","0.35","1500"]]}],
  /* The catalogue has a second, unlabelled "RPM" column: 7, 8, 9, 10, 14, 17, 34, 15 (M1..M7, M9). Hidden until the client confirms what it is. */
 },
-{id:"vane-air-motor",cat:"air-motors",name:"Vane Air Motor",img:"products/vane-air-motor-stirrers.webp",
+{id:"vane-air-motor",cat:"air-motors",name:"Vane Air Motor",img:"products/vane-air-motor.webp",
  sum:"Rugged, compact, spark-free vane motors for stirring and drive duty.",
  desc:["Kanisha Industrial Product air motors are known for their rugged construction and reliability. Air motors come in seven basic models up to 9.5 HP, with motor speeds variable from 300 to 10000 RPM. Choose from Face, Foot, Flange and NEMA 56 C standards.",
  "How an air motor operates: when compressed air enters the motor, it forces the sliding vanes out of the eccentrically mounted rotor. An extended shaft on the rotor spins to perform the work."],
@@ -335,7 +335,7 @@ const PR=[
  tag:"Reliable mixing solution for industrial process",
  desc:["An air-operated stirrer driven by a pneumatic vane motor, with an adjustable height arrangement and a propeller impeller for smooth, efficient mixing."],
  feat:[["Pneumatic vane motor drive","Air operated"],["Adjustable height arrangement","For flexible use"],["Sturdy stainless steel construction","SS304 / SS316"],["Lightweight and compact design"],["Easy installation and low maintenance"],["Smooth and efficient mixing"]],
- gallery:[["details/vane-motor.webp","Pneumatic vane motor"],["details/height-adjustment.webp","Height adjustment"],["details/propeller-impeller.webp","Propeller impeller"]]},
+ gallery:[["products/vane-air-motor.webp","Pneumatic vane motor"],["details/height-adjustment.webp","Height adjustment"],["details/propeller-impeller.webp","Propeller impeller"]]},
 {id:"piston-air-motor-stirrer",cat:"stirrers",drive:["pneumatic"],name:"Piston Air Motor Stirrer",img:"products/piston-air-motor-stirrers.webp",
  sum:"Stirrer shaft driven directly by a Kanisha piston air motor.",
  desc:["Stirrer fitted with a Kanisha piston air motor, shown with propeller and disc-type impellers. See the piston air motor page for motor models, power and speed."],
