@@ -136,6 +136,7 @@ a.card{display:block}
 .gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
 .gl figure{margin:0;border:1px solid var(--line);background:#fff}
 .gl img{width:100%;height:210px;object-fit:cover;display:block}.gl.fit{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.gl.fit img{height:340px;object-fit:contain;background:#fff}
+.gl.one{grid-template-columns:1fr}.gl.one img{height:auto;max-height:none}
 .gl figcaption{padding:10px 14px;font-weight:600;font-size:14.5px;color:var(--n)}
 .tip{background:#fff4e0;border-left:5px solid var(--o);padding:18px 22px;margin:24px 0}
 .tip b{color:var(--n)}
@@ -254,8 +255,14 @@ const CAT=[
 {id:"pumps",name:"Pumps",icon:"lay",sum:"AODD and barrel pumps in pneumatic and electric versions.",soon:true,
  intro:"Pneumatic and electric pumps for transferring liquids.",
  items:[["AODD Pump","Air operated double diaphragm pump","Pneumatic"],["Barrel Pump","Barrel and drum transfer pump","Pneumatic / Electric"]]},
-{id:"accessories",name:"Accessories",icon:"wr",sum:"Accessories and spares for our stirrers, air motors and pumps.",soon:true,
+{id:"accessories",name:"Accessories",icon:"wr",sum:"FRL, ball valves, filter silencers, PU pipe, blades and impellers.",soon:true,
  intro:"Accessories and spares for our stirrers, air motors and pumps."}
+];
+const ACC=[
+["FRL (Filter, Regulator, Lubricator)","FRL",["An FRL unit comprises a filter, a regulator and a lubricator. It is used primarily in compressed air applications to ensure the delivery of clean air at a fixed pressure.","The filter (F) generally removes particles above 40 micron in size and water, the regulator (R) controls pressure, and the lubricator (L) provides a controlled quantity of oil into the system."]],
+["Pneumatic Ball Valve","Valve",["Pneumatic ball valves control the flow of a media, liquid or gas, by means of a rotating ball with a bore. The rotating ball is turned by a pneumatic actuator.","A ball valve is one of the most common valves due to its simple operation, reliability, long service life and wide range of applications.","2-way pneumatic ball valves have 2 ports, an inlet and an outlet. The media flows from one direction to the other and the valve is used to open or close the flow. A 2-way ball valve is commonly called a shut off valve.","3-way pneumatic ball valves have 3 ports. The bore in the ball is not straight, but in an L or T formation. This allows for various circuit functions (flow directions) for the valve."]],
+["Filter Silencer","Silencer",["A filter silencer combines a particulate filter and a sound muffler. It cuts down intake or exhaust noise while blocking dust, oil mist or debris.","Used on air compressors, pneumatic valves, blowers and vacuum pumps."]],
+["PU Pipe","Pipe",["A PU (polyurethane) pipe is a flexible, abrasion-resistant tube, most commonly used for compressed air, pneumatic automation and light fluid lines.","Key strengths: tight bend radius without kinking, oil and chemical resistance, and colour options (blue, black, transparent, red, yellow)."],[["Sizes (OD × ID)","4×2.5, 6×4, 8×5, 8×6, 10×6.5, 10×8, 12×8 and 16×12 mm, matched to push-in / instant pneumatic fittings"],["Working pressure","Often around 8 – 12 bar (varies by wall thickness, brand and temperature)"]]]
 ];
 const FORMS=["Lab Stirrer","Close Drum Stirrer","Plate Mounted Stirrer","Stand Mounted Stirrer","Clamp Mounted Stirrer","Tank Mounted Stirrer","Hand Held Stirrer","Homogenisers"];
 const KAT=["Paint & Coatings","Chemical","Pharmaceutical","Food & Beverage","Cosmetics","Ink & Dyes"];
@@ -282,7 +289,11 @@ const PR=[
  gallery:[["details/vane-model-range.webp","Vane air motor models: V2, V4-F, V6, V6-F"]],fit:1},
 {id:"gear-air-motor",cat:"air-motors",name:"Gear Air Motor",img:"products/gear-air-motor.webp",
  sum:"Right-angle and in-line air gear motors, 10:1 to 60:1 ratios.",
- desc:["Air-powered gear motors are available in right-angle and in-line models, with single-reduction gear reducers in ratios from 10:1 to 60:1.","For torque ratings, sizes and mounting options, contact our team."]},
+ desc:["Air-powered gear motors are available in right-angle and in-line models, with single-reduction gear reducers in ratios from 10:1 to 60:1.","Non-reversible air motors of 0.5 to 0.6 HP are available in speeds from 80 to 21000 RPM. Reversible motors and special air motors for various applications are available on request."],
+ specs:[["Power","0.5 – 0.6 HP"],["Type","Non-reversible"],["Free speed","80 – 21000 rpm at 6.3 kg/cm² (90 PSI)"],["Stall torque","0.8 – 260 Nm"],["Air consumption","0.45 m³/min"],["Air inlet","1/4\" BSP"],["Air exhaust","3/8\" BSP"],["Shaft","Ø12 mm with 4×4×14L non-sliding key"],["Flange","Ø90 mm, 70 mm PCD, 2 holes Ø8.1"]],
+ tables:[{t:"Air motors 0.5 to 0.6 HP: technical specification",head:["Model","Max power (HP)","Free speed (rpm)","Stall torque (Nm)","O.A.L. L (mm)","Air consumption (m³/min)","Weight (kg)"],rows:[["A050-21000","0.5","21000","0.8","135","0.45","1.3"],["A050-15000","0.5","15000","1.2","135","0.45","1.3"],["A050-5000","0.5","5000","3.5","165","0.45","1.7"],["A050-3600","0.5","3600","4.9","165","0.45","1.7"],["A050-2500","0.5","2500","7.1","165","0.45","1.7"],["A050-1100","0.55","1100","17.8","195","0.45","2.0"],["A050-800","0.55","800","24","195","0.45","2.0"],["A050-650","0.6","650","32.5","195","0.45","2.0"],["A050-450","0.6","450","47.0","195","0.45","2.0"],["A050-200","0.6","200","107 *","225","0.45","2.3"],["A050-110","0.6","110","194 *","225","0.45","2.3"],["A050-80","0.6","80","260 *","225","0.45","2.3"]]}],
+ gallery:[["details/gear-air-motor-a050.webp","Air motor A050 series: dimensional drawing and specification"]],fit:true,
+ foot:"* Application on these models must be limited to 100 Nm. All specifications are at 6.3 kg/cm² (90 PSI). Starting torque is approx. 70% of stall torque. Speed at maximum power is approx. 50% of free speed."},
 /* ---------- STIRRERS: PNEUMATIC ---------- */
 {id:"pneumatic-piston-stirrer",cat:"stirrers",drive:["pneumatic"],name:"Pneumatic Piston Motor Stirrer",img:"products/pneumatic-piston-stirrer-trolley.webp",
  sum:"Trolley-mounted, height-adjustable stirrer for paint, pharma, chemical and resin mixing.",
@@ -400,7 +411,7 @@ function renderCat(c,sub){
   if(c.id=="pumps") h+=`<div class="flt">${[["","All"],["electric","Electric Pump"],["pneumatic","Pneumatic Pump"]].map(x=>`<a class="${(sub||"")==x[0]?"on":""}" href="#pumps${x[0]?"/"+x[0]:""}">${x[1]}</a>`).join("")}</div>`;
   h+=`<div class="soon">${its.map(i=>`<div class="card"><div class="ph pp w0"><svg class="i"><use href="#${c.icon}"/></svg></div><div class="b"><span class="dv">${i[2]}</span><h3>${i[0]}</h3><p>${i[1]}</p><a class="more" href="#contact" data-enq="${i[0]}">Enquire ${AR}</a></div></div>`).join("")}</div><div class="tip"><b>Specifications coming soon.</b> For models, capacities and prices, contact our team.</div>`;
  }else if(c.id=="accessories"){
-  h+=`<h3 class="sec" style="margin-top:0">Stirrer blades & impellers</h3><div class="pl">${IMP.map(icard).join("")}</div><div class="tip"><b>Need another accessory or spare?</b> Tell us what you need and we will help you choose.</div><a class="btn" href="#contact" data-enq="${c.name}">Enquire now ${AR}</a>`;
+  h+=`<div class="soon" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">${ACC.map(a=>`<div class="card"><div class="b" style="padding-top:26px"><span class="dv">${a[1]}</span><h3>${a[0]}</h3>${a[2].map(t=>`<p>${t}</p>`).join("")}${a[3]?kv(a[3]):""}<a class="more" href="#contact" data-enq="${a[0]}">Enquire ${AR}</a></div></div>`).join("")}</div><h3 class="sec">Stirrer blades & impellers</h3><div class="pl">${IMP.map(icard).join("")}</div><div class="tip" style="margin-top:30px"><b>Need another accessory or spare?</b> Tell us what you need and we will help you choose.</div><a class="btn" href="#contact" data-enq="${c.name}">Enquire now ${AR}</a>`;
  }else if(c.soon){
   h+=`<div class="tip"><b>Product details coming soon.</b> Tell us what you need and we will help you choose the right accessory.</div><a class="btn" href="#contact" data-enq="${c.name}">Enquire now ${AR}</a>`;
  }else{
@@ -420,7 +431,7 @@ function renderProduct(p){
  if(p.specs) h+=`<h3 class="sec">Technical specifications</h3>${kv(p.specs)}`;
  (p.tables||[]).forEach(t=>h+=tb(t));
  if(p.apps) h+=`<h3 class="sec">Applications</h3><div class="ap">${p.apps.map(a=>`<span>${a}</span>`).join("")}</div>`;
- if(p.gallery) h+=`<h3 class="sec">Gallery</h3><div class="gl ${p.fit?"fit":""}">${p.gallery.map(g=>`<figure><img src="${I(g[0])}" alt="${g[1]}" loading="lazy"><figcaption>${g[1]}</figcaption></figure>`).join("")}</div>`;
+ if(p.gallery) h+=`<h3 class="sec">Gallery</h3><div class="gl ${p.fit?"fit":""} ${p.gallery.length==1?"one":""}">${p.gallery.map(g=>`<figure><img src="${I(g[0])}" alt="${g[1]}" loading="lazy"><figcaption>${g[1]}</figcaption></figure>`).join("")}</div>`;
  if(p.foot) h+=`<div class="tip"><b>${p.foot}</b></div>`;
  const rel=PR.filter(x=>x.cat==p.cat&&x.id!=p.id).slice(0,3);
  if(rel.length) h+=`<h3 class="sec">More in ${c.name}</h3><div class="pl">${rel.map(pcard).join("")}</div>`;
