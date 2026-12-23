@@ -46,7 +46,7 @@ section{padding:84px 0}.sh{text-align:center;max-width:640px;margin:0 auto 46px}
 .br{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:10px}.br div{width:calc(25% - 12px)}.br img{max-width:100%;max-height:100%;object-fit:contain}.br div.dk{background:#0f1e3d!important}.br div{height:110px;box-sizing:border-box;padding:14px;border:2px dashed #c8d3e6;border-radius:16px;display:flex;align-items:center;justify-content:center;color:#8794ad;font-size:13px;font-weight:600;background:#fff}
 .faq{background:var(--soft)}.fq{max-width:820px;margin:auto;display:grid;gap:12px}.fq details{background:#fff;border-radius:16px;padding:18px 22px;border-left:5px solid var(--g)}.fq details:nth-child(even){border-color:var(--o)}.fq summary{font-weight:600;cursor:pointer}.fq p{color:var(--mut);margin-top:10px}
 @media(max-width:900px){.fg,.tg{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.br div{width:calc(50% - 8px)}.gal{grid-template-columns:1fr 1fr}.gal .tl{grid-column:span 2}}
-.pgh{padding:70px 0;background:linear-gradient(120deg,var(--n),#1b3a78);color:#fff;position:relative;overflow:hidden}.pgh:after{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(var(--o),transparent 70%);opacity:.5}.pgh h1{font-size:clamp(32px,5vw,50px);position:relative;z-index:1}.pgh p{color:#cfd8ea;position:relative;z-index:1}
+.pgh{padding:70px 0;background:linear-gradient(120deg,var(--n),#1b3a78);color:#fff;position:relative;overflow:hidden}.pgh h1{font-size:clamp(32px,5vw,50px);position:relative;z-index:1}.pgh p{color:#cfd8ea;position:relative;z-index:1}
 .pl{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.pl .ph{height:200px}
 .vals{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
 .vals>div{padding:28px;border-radius:20px;background:var(--soft)}.vals>div:nth-child(2){background:#fff4e0}.vals>div:nth-child(3){background:#e7f6ec}.vals .i{font-size:30px;color:var(--o);margin-bottom:10px}
@@ -85,11 +85,11 @@ header{border-bottom:3px solid var(--o)}nav a{text-transform:uppercase;letter-sp
 .br div{border:2px solid var(--n);color:var(--n)}
 .fq details,.fq details:nth-child(even){border-left:6px solid var(--o);border-color:var(--o)}
 .cta2{background:var(--n);border-left:14px solid var(--o)}
-.pgh{background:var(--n)}.pgh:after{background:var(--hz);opacity:1;width:260px;height:auto;inset:0 0 0 auto;border-radius:0;clip-path:polygon(50px 0,100% 0,100% 100%,0 100%)}
+.pgh{background:var(--n)}
 .vals>div,.vals>div:nth-child(n){background:var(--soft);border-left:6px solid var(--o)}.vals .i{color:var(--o)}
 form{border-top:6px solid var(--o)}.cr{border:2px solid var(--n)}
 footer{background:#0b1220;border-top:6px solid;border-image:var(--hz) 6}
-@media(max-width:900px){.pgh:after{width:90px}}
+
 /* fonts: Inter headings, Roboto body */
 body,input,textarea,select,.btn,p,li,summary,small{font-family:Roboto,system-ui,sans-serif}
 h1,h2,h3,h4,.stats b,.st:before,.tq .q,footer h4,.sh small,nav a,.btn{font-family:Inter,system-ui,sans-serif}
@@ -261,7 +261,7 @@ const ACC=[
 ["FRL (Filter, Regulator, Lubricator)","FRL",["An FRL unit comprises a filter, a regulator and a lubricator. It is used primarily in compressed air applications to ensure the delivery of clean air at a fixed pressure.","The filter (F) generally removes particles above 40 micron in size and water, the regulator (R) controls pressure, and the lubricator (L) provides a controlled quantity of oil into the system."],null,"products/frl-unit.webp"],
 ["Ball Valve","Valve",["Pneumatic ball valves control the flow of a media, liquid or gas, by means of a rotating ball with a bore. The rotating ball is turned by a pneumatic actuator.","A ball valve is one of the most common valves due to its simple operation, reliability, long service life and wide range of applications.","2-way pneumatic ball valves have 2 ports, an inlet and an outlet. The media flows from one direction to the other and the valve is used to open or close the flow. A 2-way ball valve is commonly called a shut off valve.","3-way pneumatic ball valves have 3 ports. The bore in the ball is not straight, but in an L or T formation. This allows for various circuit functions (flow directions) for the valve."],null,"products/ball-valve.webp"],
 ["Filter Silencer","Silencer",["A filter silencer combines a particulate filter and a sound muffler. It cuts down intake or exhaust noise while blocking dust, oil mist or debris.","Used on air compressors, pneumatic valves, blowers and vacuum pumps."],null,"products/filter-silencer.webp"],
-["PU Pipe","Pipe",["A PU (polyurethane) pipe is a flexible, abrasion-resistant tube, most commonly used for compressed air, pneumatic automation and light fluid lines.","Key strengths: tight bend radius without kinking, oil and chemical resistance, and colour options (blue, black, transparent, red, yellow)."],[["Sizes (OD × ID)","4×2.5, 6×4, 8×5, 8×6, 10×6.5, 10×8, 12×8 and 16×12 mm, matched to push-in / instant pneumatic fittings"],["Working pressure","Often around 8 – 12 bar (varies by wall thickness, brand and temperature)"]]],
+["PU Pipe","Pipe",["A PU (polyurethane) pipe is a flexible, abrasion-resistant tube, most commonly used for compressed air, pneumatic automation and light fluid lines.","Key strengths: tight bend radius without kinking, oil and chemical resistance, and colour options (blue, black, transparent, red, yellow)."],[["Sizes (OD × ID)","4×2.5, 6×4, 8×5, 8×6, 10×6.5, 10×8, 12×8 and 16×12 mm, matched to push-in / instant pneumatic fittings"],["Working pressure","Often around 8 – 12 bar (varies by wall thickness, brand and temperature)"]],"products/pu-pipe.webp"],
 ["PU Fittings","Fitting",["Push-in pneumatic fittings connect PU pipe to valves, FRL units, cylinders and other air equipment.","The pipe pushes in to connect and is released by pressing the collar, so no tools are needed on the pipe end."],null,"products/pu-fittings.webp"]
 ];
 const FORMS=["Lab Stirrer","Close Drum Stirrer","Plate Mounted Stirrer","Stand Mounted Stirrer","Clamp Mounted Stirrer","Tank Mounted Stirrer","Hand Held Stirrer","Homogenisers"];
@@ -348,6 +348,24 @@ const PR=[
  sum:"Pneumatic stirrer on a height-adjustable floor stand.",desc:[SOON],soon:true},
 {id:"hand-held-pneumatic-stirrer",cat:"stirrers",drive:["pneumatic"],name:"Hand Held Pneumatic Stirrer",img:"products/hand-held-pneumatic-stirrer.webp",
  sum:"Portable air-powered hand-held stirrer.",desc:[SOON],soon:true},
+{id:"closed-drum-vane-stirrer",cat:"stirrers",drive:["pneumatic"],name:"Pneumatic Vane Motor Closed Drum Stirrer",img:"products/closed-drum-vane-stirrer.webp",
+ sum:"Vane air motor mixer for closed plastic and metal drums.",
+ desc:["Closed drum pneumatic mixers are used to mix contents in closed plastic and metal drums. These air mixers are designed, engineered and built to provide long life and trouble-free service in a wide variety of blending and mixing operations.","They use flexible impellers that are collapsed when they enter the drum and open when stirring starts."],
+ feat:[["Fits closed drums"],["Collapsible impellers"],["Plastic and metal drums"],["Long, trouble-free service life"]],
+ specs:[["Motor power (HP)","0.125, 0.25, 0.33, 0.5, 0.9, 1.7, 4"],["Speed","150 – 3000 RPM"],["Motor type","Vane"],["Material of construction","Stainless steel and mild steel"]]},
+{id:"closed-drum-piston-stirrer",cat:"stirrers",drive:["pneumatic"],name:"Pneumatic Piston Motor Closed Drum Stirrer",img:"products/closed-drum-piston-stirrer.webp",
+ sum:"Piston air motor mixer for closed plastic and metal drums.",
+ desc:["Closed drum pneumatic mixers are used to mix contents in closed plastic and metal drums. These air mixers are designed, engineered and built to provide long life and trouble-free service in a wide variety of blending and mixing operations.","They use flexible impellers that are collapsed when they enter the drum and open when stirring starts."],
+ feat:[["Fits closed drums"],["Collapsible impellers"],["Plastic and metal drums"],["Long, trouble-free service life"]],
+ specs:[["Motor power (HP)","0.125, 0.25, 0.33, 0.5, 0.9, 1.7, 4"],["Speed","150 – 3000 RPM"],["Motor type","Piston"],["Material of construction","Stainless steel and mild steel"]]},
+{id:"plate-mounted-vane-stirrer",cat:"stirrers",drive:["pneumatic"],name:"Pneumatic Vane Motor Plate Mounted Stirrer",img:"products/plate-mounted-vane-stirrer.webp",
+ sum:"Plate-mounted stirrer driven by a pneumatic vane motor.",
+ desc:["Plate-mounted stirrer driven by a pneumatic vane motor."]},
+{id:"portable-clamp-stirrer",cat:"stirrers",drive:["pneumatic"],name:"Portable Clamp Type Pneumatic Stirrer",img:"products/portable-clamp-stirrer.webp",
+ sum:"C-clamp mixer that fixes easily to the wall of a drum or barrel.",
+ desc:["A portable C-clamp design for easy fixing to the wall of a plastic drum or metal barrel. Best suited to mixing multiple drums, and economical in design."],
+ feat:[["Portable C-clamp design"],["Sturdy clamping mechanism"],["Wide clamping face","More surface area for better grip and stability"],["Economical for multiple drums"]],
+ specs:[["Motor power (HP)","0.125, 0.25, 0.33, 0.5, 0.9, 1.7, 4"],["Speed","150 – 3000 RPM"],["Motor type","Piston, Vane"],["Material of construction","Stainless steel and mild steel"]]},
 /* ---------- STIRRERS: BOTH ---------- */
 {id:"tank-mounted-stirrer",cat:"stirrers",drive:["pneumatic","electric"],name:"Tank Mounted Stirrer",img:"products/tank-mounted-stirrer.webp",
  sum:"Top-mounted stirrer for 50 to 500 litre tanks, electric or pneumatic.",
